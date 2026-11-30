@@ -5784,6 +5784,12 @@ export interface components {
       rapid?: number;
       blitz?: number;
     };
+    BroadcastPlayerPerformance: {
+      [key: string]: {
+        rating: number;
+        isUncertain: boolean;
+      };
+    };
     BroadcastPlayerTiebreak: {
       extendedCode: components["schemas"]["BroadcastTiebreakExtendedCode"];
       description: string;
@@ -5797,7 +5803,7 @@ export interface components {
       /** @description Player's ratings at the time of the tournament. */
       ratingsMap?: components["schemas"]["StatByFideTC"];
       /** @description Performance ratings by FIDE time control. */
-      performances?: components["schemas"]["StatByFideTC"];
+      performances?: components["schemas"]["BroadcastPlayerPerformance"];
       tiebreaks?: components["schemas"]["BroadcastPlayerTiebreak"][];
       rank?: number;
     };
