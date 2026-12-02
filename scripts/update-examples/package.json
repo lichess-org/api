@@ -9,11 +9,11 @@
     "format": "oxfmt"
   },
   "dependencies": {
-    "openapi-fetch": "^0.13.8"
+    "openapi-fetch": "^0.17.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "oxfmt": "^0.79.0"
+    "oxfmt": "^0.81.0"
   },
   "peerDependencies": {
     "typescript": "^7.0.2"

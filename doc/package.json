@@ -4,14 +4,14 @@
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "devDependencies": {
-    "@redocly/cli": "^2.82.0",
-    "@scalar/api-reference": "^1.82.1",
-    "@scalar/cli": "^2.21.0",
+    "@redocly/cli": "^2.86.0",
+    "@scalar/api-reference": "^1.86.1",
+    "@scalar/cli": "^2.25.1",
     "@stoplight/spectral-cli": "^6.17.1",
     "@stoplight/spectral-rulesets": "^1.23.1",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.81.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-restart": "^2.0.0"
   },
   "scripts": {
