@@ -1,78 +1,213 @@
 value:
   {
     "days": 30,
-    "global": { "nb": 11, "firstWins": 6, "replayWins": 0, "puzzleRatingAvg": 1564, "performance": 1609 },
+    "global": { "nb": 2184, "firstWins": 1091, "replayWins": 1, "puzzleRatingAvg": 1546, "performance": 1546 },
     "themes":
       {
         "middlegame":
           {
             "theme": "Middlegame",
-            "results": { "nb": 9, "firstWins": 5, "replayWins": 0, "puzzleRatingAvg": 1634, "performance": 1690 },
-          },
-        "fork":
-          {
-            "theme": "Fork",
-            "results": { "nb": 3, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1611, "performance": 1444 },
+            "results": { "nb": 1264, "firstWins": 637, "replayWins": 1, "puzzleRatingAvg": 1602, "performance": 1606 },
           },
         "endgame":
           {
             "theme": "Endgame",
-            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1250, "performance": 1250 },
+            "results": { "nb": 661, "firstWins": 319, "replayWins": 0, "puzzleRatingAvg": 1458, "performance": 1441 },
           },
-        "advancedPawn":
+        "fork":
           {
-            "theme": "Advanced pawn",
-            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1250, "performance": 1250 },
+            "theme": "Fork",
+            "results": { "nb": 523, "firstWins": 271, "replayWins": 1, "puzzleRatingAvg": 1404, "performance": 1422 },
           },
-        "defensiveMove":
+        "opening":
           {
-            "theme": "Defensive move",
-            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1280, "performance": 1280 },
-          },
-        "skewer":
-          {
-            "theme": "Skewer",
-            "results": { "nb": 2, "firstWins": 2, "replayWins": 0, "puzzleRatingAvg": 1591, "performance": 2091 },
-          },
-        "deflection":
-          {
-            "theme": "Deflection",
-            "results": { "nb": 1, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 1333, "performance": 833 },
-          },
-        "sacrifice":
-          {
-            "theme": "Sacrifice",
-            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 2165, "performance": 2665 },
-          },
-        "promotion":
-          {
-            "theme": "Promotion",
-            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1167, "performance": 1667 },
+            "theme": "Opening",
+            "results": { "nb": 259, "firstWins": 135, "replayWins": 0, "puzzleRatingAvg": 1496, "performance": 1517 },
           },
         "discoveredAttack":
           {
             "theme": "Discovered attack",
-            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1167, "performance": 1667 },
+            "results": { "nb": 172, "firstWins": 87, "replayWins": 0, "puzzleRatingAvg": 1509, "performance": 1515 },
           },
-        "bishopEndgame":
+        "pin":
           {
-            "theme": "Bishop endgame",
-            "results": { "nb": 1, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 1333, "performance": 833 },
+            "theme": "Pin",
+            "results": { "nb": 148, "firstWins": 77, "replayWins": 0, "puzzleRatingAvg": 1585, "performance": 1605 },
           },
         "hangingPiece":
           {
             "theme": "Hanging piece",
-            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1631, "performance": 2131 },
+            "results": { "nb": 134, "firstWins": 74, "replayWins": 0, "puzzleRatingAvg": 1537, "performance": 1589 },
           },
-        "interference":
+        "mate":
           {
-            "theme": "Interference",
-            "results": { "nb": 1, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 1489, "performance": 989 },
+            "theme": "Checkmate",
+            "results": { "nb": 120, "firstWins": 52, "replayWins": 0, "puzzleRatingAvg": 1306, "performance": 1239 },
+          },
+        "kingsideAttack":
+          {
+            "theme": "Kingside attack",
+            "results": { "nb": 104, "firstWins": 50, "replayWins": 0, "puzzleRatingAvg": 1588, "performance": 1569 },
+          },
+        "deflection":
+          {
+            "theme": "Deflection",
+            "results": { "nb": 99, "firstWins": 47, "replayWins": 0, "puzzleRatingAvg": 1641, "performance": 1616 },
+          },
+        "defensiveMove":
+          {
+            "theme": "Defensive move",
+            "results": { "nb": 88, "firstWins": 45, "replayWins": 0, "puzzleRatingAvg": 1787, "performance": 1798 },
+          },
+        "sacrifice":
+          {
+            "theme": "Sacrifice",
+            "results": { "nb": 82, "firstWins": 39, "replayWins": 0, "puzzleRatingAvg": 1778, "performance": 1754 },
+          },
+        "intermezzo":
+          {
+            "theme": "Intermezzo",
+            "results": { "nb": 65, "firstWins": 30, "replayWins": 0, "puzzleRatingAvg": 1665, "performance": 1627 },
+          },
+        "skewer":
+          {
+            "theme": "Skewer",
+            "results": { "nb": 64, "firstWins": 30, "replayWins": 0, "puzzleRatingAvg": 1447, "performance": 1416 },
+          },
+        "trappedPiece":
+          {
+            "theme": "Trapped piece",
+            "results": { "nb": 64, "firstWins": 40, "replayWins": 0, "puzzleRatingAvg": 1614, "performance": 1739 },
+          },
+        "advancedPawn":
+          {
+            "theme": "Advanced pawn",
+            "results": { "nb": 62, "firstWins": 27, "replayWins": 0, "puzzleRatingAvg": 1578, "performance": 1513 },
           },
         "attraction":
           {
             "theme": "Attraction",
-            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 2165, "performance": 2665 },
+            "results": { "nb": 57, "firstWins": 29, "replayWins": 0, "puzzleRatingAvg": 1785, "performance": 1794 },
+          },
+        "quietMove":
+          {
+            "theme": "Quiet move",
+            "results": { "nb": 49, "firstWins": 26, "replayWins": 0, "puzzleRatingAvg": 1954, "performance": 1985 },
+          },
+        "exposedKing":
+          {
+            "theme": "Exposed king",
+            "results": { "nb": 41, "firstWins": 18, "replayWins": 0, "puzzleRatingAvg": 1846, "performance": 1785 },
+          },
+        "promotion":
+          {
+            "theme": "Promotion",
+            "results": { "nb": 35, "firstWins": 16, "replayWins": 0, "puzzleRatingAvg": 1570, "performance": 1527 },
+          },
+        "rookEndgame":
+          {
+            "theme": "Rook endgame",
+            "results": { "nb": 32, "firstWins": 15, "replayWins": 0, "puzzleRatingAvg": 1224, "performance": 1193 },
+          },
+        "capturingDefender":
+          {
+            "theme": "Capture the defender",
+            "results": { "nb": 28, "firstWins": 14, "replayWins": 0, "puzzleRatingAvg": 1645, "performance": 1645 },
+          },
+        "backRankMate":
+          {
+            "theme": "Back rank mate",
+            "results": { "nb": 25, "firstWins": 9, "replayWins": 0, "puzzleRatingAvg": 1079, "performance": 939 },
+          },
+        "clearance":
+          {
+            "theme": "Clearance",
+            "results": { "nb": 22, "firstWins": 6, "replayWins": 0, "puzzleRatingAvg": 1737, "performance": 1510 },
+          },
+        "queensideAttack":
+          {
+            "theme": "Queenside attack",
+            "results": { "nb": 21, "firstWins": 11, "replayWins": 0, "puzzleRatingAvg": 1571, "performance": 1595 },
+          },
+        "interference":
+          {
+            "theme": "Interference",
+            "results": { "nb": 14, "firstWins": 9, "replayWins": 0, "puzzleRatingAvg": 1617, "performance": 1760 },
+          },
+        "attackingF2F7":
+          {
+            "theme": "Attacking f2 or f7",
+            "results": { "nb": 13, "firstWins": 8, "replayWins": 0, "puzzleRatingAvg": 1601, "performance": 1716 },
+          },
+        "xRayAttack":
+          {
+            "theme": "X-Ray attack",
+            "results": { "nb": 7, "firstWins": 3, "replayWins": 0, "puzzleRatingAvg": 1564, "performance": 1493 },
+          },
+        "queenEndgame":
+          {
+            "theme": "Queen endgame",
+            "results": { "nb": 6, "firstWins": 4, "replayWins": 0, "puzzleRatingAvg": 1493, "performance": 1660 },
+          },
+        "bishopEndgame":
+          {
+            "theme": "Bishop endgame",
+            "results": { "nb": 6, "firstWins": 2, "replayWins": 0, "puzzleRatingAvg": 1639, "performance": 1472 },
+          },
+        "queenRookEndgame":
+          {
+            "theme": "Queen and Rook",
+            "results": { "nb": 5, "firstWins": 4, "replayWins": 0, "puzzleRatingAvg": 1745, "performance": 2045 },
+          },
+        "knightEndgame":
+          {
+            "theme": "Knight endgame",
+            "results": { "nb": 5, "firstWins": 2, "replayWins": 0, "puzzleRatingAvg": 1376, "performance": 1276 },
+          },
+        "doubleCheck":
+          {
+            "theme": "Double check",
+            "results": { "nb": 5, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 1695, "performance": 1195 },
+          },
+        "enPassant":
+          {
+            "theme": "En passant",
+            "results": { "nb": 4, "firstWins": 3, "replayWins": 0, "puzzleRatingAvg": 1747, "performance": 1997 },
+          },
+        "pawnEndgame":
+          {
+            "theme": "Pawn endgame",
+            "results": { "nb": 4, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1701, "performance": 1451 },
+          },
+        "underPromotion":
+          {
+            "theme": "Underpromotion",
+            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1817, "performance": 1817 },
+          },
+        "castling":
+          {
+            "theme": "Castling",
+            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1865, "performance": 1865 },
+          },
+        "smotheredMate":
+          {
+            "theme": "Smothered mate",
+            "results": { "nb": 2, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 1573, "performance": 1573 },
+          },
+        "zugzwang":
+          {
+            "theme": "Zugzwang",
+            "results": { "nb": 1, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 2320, "performance": 1820 },
+          },
+        "anastasiaMate":
+          {
+            "theme": "Anastasia's mate",
+            "results": { "nb": 1, "firstWins": 1, "replayWins": 0, "puzzleRatingAvg": 2527, "performance": 3027 },
+          },
+        "doubleBishopMate":
+          {
+            "theme": "Double bishop mate",
+            "results": { "nb": 1, "firstWins": 0, "replayWins": 0, "puzzleRatingAvg": 876, "performance": 376 },
           },
       },
   }

@@ -4,11 +4,11 @@ value:
     "duels": [],
     "secondsToStart": 300,
     "standing": { "page": 1, "players": [] },
-    "id": "6Fu3I7Fe",
+    "id": "Pp3Kb37T",
     "createdBy": "bobby",
-    "startsAt": "2026-10-26T23:45:20.728078Z",
+    "startsAt": "2026-12-02T04:22:16.04596Z",
     "system": "arena",
-    "fullName": "Rudenko Arena",
+    "fullName": "Smyslov Arena",
     "minutes": 60,
     "perf": { "key": "blitz", "name": "Blitz", "icon": ")" },
     "clock": { "limit": 300, "increment": 0 },
@@ -18,9 +18,9 @@ value:
     "verdicts": { "list": [{ "condition": "Bot players are not allowed", "verdict": "ok" }], "accepted": true },
     "quote":
       {
-        "text": "In Fischer's hands, a slight theoretical advantage is as good a being a queen ahead.",
-        "author": "Isaac Kashdan",
+        "text": "I detest the endgame. A well-played game should be practically decided in the middlegame.",
+        "author": "David Janowski",
       },
-    "greatPlayer": { "name": "Rudenko", "url": "https://wikipedia.org/wiki/Lyudmila_Rudenko" },
+    "greatPlayer": { "name": "Smyslov", "url": "https://wikipedia.org/wiki/Vasily_Smyslov" },
     "myUsername": "Bobby",
   }

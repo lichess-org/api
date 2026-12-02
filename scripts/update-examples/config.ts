@@ -9,7 +9,7 @@ export const prodClient = () =>
     baseUrl: "https://lichess.org",
   });
 
-export const localUrl = "http://localhost:9663";
+export const localUrl = "https://lila.localhost";
 
 export const localClient = (as?: string) =>
   createClient<paths>({
@@ -103,7 +103,8 @@ export async function example(category: string, name: string, response: unknown,
 
   const contents =
     filetype === "json"
-      ? `value: ${JSON.stringify(data, null, 2)}`
+      ? // Lines after the first are indented under `value`, or the closing bracket at column 0 is invalid YAML
+        `value: ${JSON.stringify(data, null, 2).replaceAll("\n", "\n  ")}`
       : ["value: |", ...(data as string).split("\n").map(line => `  ${line}`)].join("\n");
 
   await Bun.write(filename, contents.replaceAll(localUrl, "https://lichess.org") + "\n");

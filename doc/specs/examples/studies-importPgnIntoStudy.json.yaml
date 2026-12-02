@@ -3,13 +3,13 @@ value:
     "chapters":
       [
         {
-          "id": "dLpkgwla",
+          "id": "pKh7rOQF",
           "name": "Paul Morphy - Duke Karl / Count Isouard",
           "players": [{ "name": "Paul Morphy" }, { "name": "Duke Karl / Count Isouard" }],
           "status": "1-0",
         },
         {
-          "id": "lIlpub3T",
+          "id": "CrdrcQph",
           "name": "Alice - Bob",
           "players": [{ "name": "Alice" }, { "name": "Bob" }],
           "status": "1-0",

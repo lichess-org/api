@@ -1,9 +1,9 @@
 value:
   {
     "user": { "name": "thibault" },
-    "perf": { "glicko": { "rating": 1744.46, "deviation": 48.6 }, "nb": 11924, "progress": -4 },
-    "rank": null,
-    "percentile": 74.4,
+    "perf": { "glicko": { "rating": 1749.46, "deviation": 45.31 }, "nb": 11959, "progress": -5 },
+    "rank": 168290,
+    "percentile": 76,
     "stat":
       {
         "highest": { "int": 1970, "at": "2022-02-23T13:44:54.633Z", "gameId": "Blpjmhnf" },
@@ -82,22 +82,27 @@ value:
           },
         "count":
           {
-            "all": 12414,
-            "rated": 11802,
-            "win": 5864,
-            "loss": 5953,
-            "draw": 597,
-            "tour": 1604,
+            "all": 12449,
+            "rated": 11837,
+            "win": 5880,
+            "loss": 5970,
+            "draw": 599,
+            "tour": 1613,
             "berserk": 52,
-            "opAvg": 1707.43,
-            "seconds": 3945455,
+            "opAvg": 1707.61,
+            "seconds": 3963277,
             "disconnects": 9,
           },
         "resultStreak":
           {
             "win":
               {
-                "cur": { "v": 0 },
+                "cur":
+                  {
+                    "v": 1,
+                    "from": { "at": "2026-11-30T18:42:51.905Z", "gameId": "FNe0bkfo" },
+                    "to": { "at": "2026-11-30T18:57:06.803Z", "gameId": "FNe0bkfo" },
+                  },
                 "max":
                   {
                     "v": 11,
@@ -107,12 +112,7 @@ value:
               },
             "loss":
               {
-                "cur":
-                  {
-                    "v": 2,
-                    "from": { "at": "2026-10-08T17:34:42.466Z", "gameId": "HK6LnPBQ" },
-                    "to": { "at": "2026-10-12T14:14:43.311Z", "gameId": "PndlSDZg" },
-                  },
+                "cur": { "v": 0 },
                 "max":
                   {
                     "v": 19,
@@ -143,7 +143,7 @@ value:
                     "to": { "at": "2024-10-18T20:54:30.256Z", "gameId": "1HeDeGbe" },
                   },
               },
-            "lastDate": "2026-10-12T14:14:43.311Z",
+            "lastDate": "2026-11-30T18:57:06.803Z",
           },
       },
   }

@@ -1,23 +1,23 @@
 value:
   {
-    "id": "efC9e9X2",
+    "id": "o8aMZJx0",
     "rated": false,
     "variant": "standard",
     "speed": "blitz",
     "perf": "blitz",
-    "createdAt": 1793058153923,
-    "lastMoveAt": 1793058153923,
+    "createdAt": 1796185167968,
+    "lastMoveAt": 1796185167968,
     "status": "started",
     "source": "api",
     "players":
       {
-        "white":
+        "white": { "user": { "name": "Sai", "flair": "smileys.tired-face", "id": "sai" }, "rating": 1454 },
+        "black":
           {
             "user":
-              { "name": "Sai", "flair": "people.fairy-dark-skin-tone", "patron": true, "patronColor": 1, "id": "sai" },
-            "rating": 1639,
+              { "name": "Nushi", "flair": "symbols.cool-button", "patron": true, "patronColor": 1, "id": "nushi" },
+            "rating": 1173,
           },
-        "black": { "user": { "name": "Nushi", "id": "nushi" }, "rating": 1085 },
       },
     "moves": "",
     "clock": { "initial": 300, "increment": 0, "totalTime": 300 },

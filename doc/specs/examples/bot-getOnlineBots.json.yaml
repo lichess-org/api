@@ -4,11 +4,11 @@ value:
     "username": "maia1",
     "perfs":
       {
-        "bullet": { "games": 232870, "rating": 1543, "rd": 45, "prog": -1 },
-        "blitz": { "games": 447373, "rating": 1342, "rd": 45, "prog": -34 },
-        "rapid": { "games": 647359, "rating": 1560, "rd": 45, "prog": -13 },
-        "classical": { "games": 164566, "rating": 1693, "rd": 45, "prog": -13 },
-        "correspondence": { "games": 265, "rating": 1527, "rd": 227, "prog": -18, "prov": true },
+        "bullet": { "games": 236804, "rating": 1687, "rd": 45, "prog": -33 },
+        "blitz": { "games": 458490, "rating": 1354, "rd": 45, "prog": 29 },
+        "rapid": { "games": 675779, "rating": 1519, "rd": 45, "prog": -34 },
+        "classical": { "games": 169633, "rating": 1662, "rd": 45, "prog": -2 },
+        "correspondence": { "games": 265, "rating": 1527, "rd": 229, "prog": -18, "prov": true },
       },
     "title": "BOT",
     "verified": true,
@@ -19,6 +19,6 @@ value:
         "realName": "Maia Chess 1100",
         "links": "https://maiachess.com\r\nhttps://github.com/CSSLab/maia-chess\r\nhttps://twitter.com/maiachess",
       },
-    "seenAt": 1793057870119,
-    "playTime": { "total": 1385686287, "tv": 3032647, "human": 1115346138 },
+    "seenAt": 1796184705208,
+    "playTime": { "total": 1416325525, "tv": 3032711, "human": 1145165160 },
   }

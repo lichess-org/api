@@ -11,54 +11,33 @@ value:
             {
               "msg":
                 {
-                  "id": "AAAAAACq",
+                  "id": "AAAAAACi",
                   "team": { "id": "open-chess-club", "name": "Open Chess Club" },
-                  "text": "Reminder to keep games friendly, no berserking on your teammates!",
-                  "sender":
-                    {
-                      "name": "Mary",
-                      "flair": "people.man-in-steamy-room-medium-skin-tone",
-                      "patron": true,
-                      "patronColor": 1,
-                      "id": "mary",
-                    },
-                  "date": 1791419260927,
+                  "text": "Reminder that the team battle lineup locks an hour before start.",
+                  "sender": { "name": "Bobby", "id": "bobby" },
+                  "date": 1796137416419,
                 },
               "seen": false,
             },
             {
               "msg":
                 {
-                  "id": "AAAAAACp",
+                  "id": "AAAAAACh",
                   "team": { "id": "open-chess-club", "name": "Open Chess Club" },
-                  "text": "Welcome to all our new members, glad to have you on the team!",
-                  "sender":
-                    {
-                      "name": "Mary",
-                      "flair": "people.man-in-steamy-room-medium-skin-tone",
-                      "patron": true,
-                      "patronColor": 1,
-                      "id": "mary",
-                    },
-                  "date": 1791409862727,
+                  "text": "Looking for volunteers to help organize next month's tournament.",
+                  "sender": { "name": "Bobby", "id": "bobby" },
+                  "date": 1792458872881,
                 },
               "seen": false,
             },
             {
               "msg":
                 {
-                  "id": "AAAAAACr",
+                  "id": "AAAAAACg",
                   "team": { "id": "open-chess-club", "name": "Open Chess Club" },
-                  "text": "Anyone free to captain a match this weekend? Reply here.",
-                  "sender":
-                    {
-                      "name": "Mary",
-                      "flair": "people.man-in-steamy-room-medium-skin-tone",
-                      "patron": true,
-                      "patronColor": 1,
-                      "id": "mary",
-                    },
-                  "date": 1788493676422,
+                  "text": "Reminder: team battle starts in 30 minutes, get in the queue!",
+                  "sender": { "name": "Mary", "flair": "activity.lichess-variant-antichess", "id": "mary" },
+                  "date": 1789460174502,
                 },
               "seen": false,
             },
@@ -70,89 +49,49 @@ value:
       },
     "byTeam":
       [
+        { "team": { "id": "open-chess-club", "name": "Open Chess Club" }, "unread": 1, "last": 1796137416419 },
         {
           "team":
             {
-              "id": "ignorance-is-blitz",
-              "name": "Ignorance is Blitz",
-              "flair": "people.woman-running-facing-right-medium-dark-skin-tone",
+              "id": "stalemate-declined",
+              "name": "Stalemate Declined",
+              "flair": "people.woman-playing-handball-medium-dark-skin-tone",
             },
-          "unread": 3,
-          "last": 1793024034576,
-        },
-        { "team": { "id": "knights-to-meet-you", "name": "Knights to Meet You" }, "unread": 4, "last": 1792963526359 },
-        {
-          "team":
-            {
-              "id": "we-shall-fight-on-the-lichess",
-              "name": "We Shall Fight on the Lichess",
-              "flair": "objects.nine-thirty",
-            },
-          "unread": 2,
-          "last": 1792867453585,
+          "unread": 5,
+          "last": 1796009907783,
         },
         {
           "team":
-            {
-              "id": "two-bishops-two-steeds-two-wellhidden-beads",
-              "name": "Two bishops, two steeds, two well-hidden beads",
-              "flair": "people.men-wrestling-light-skin-tone-medium-skin-tone",
-            },
-          "unread": 4,
-          "last": 1792840230211,
+            { "id": "the-fischermen", "name": "The Fischermen", "flair": "people.man-mage-medium-dark-skin-tone" },
+          "unread": 1,
+          "last": 1795593650995,
         },
+        { "team": { "id": "god-sac-the-queen", "name": "God Sac the Queen" }, "unread": 5, "last": 1795554929974 },
+        { "team": { "id": "private-chess-club", "name": "Private Chess Club" }, "unread": 3, "last": 1795504514556 },
         {
           "team":
             {
-              "id": "on-topalov-the-world",
-              "name": "On Topalov The World",
-              "flair": "people.office-worker-medium-dark-skin-tone",
-            },
-          "unread": 6,
-          "last": 1792776702283,
-        },
-        {
-          "team":
-            {
-              "id": "plugfish-and-the-ambiguity-of-engine-depth",
-              "name": "Plugfish and the Ambiguity of Engine Depth",
-              "flair": "people.person-facepalming-medium-light-skin-tone",
+              "id": "just-look-at-the-position",
+              "name": "Just look at the position",
+              "flair": "people.man-teacher-medium-light-skin-tone",
             },
           "unread": 2,
-          "last": 1792252844778,
+          "last": 1795379741905,
         },
-        { "team": { "id": "boogie-knights", "name": "Boogie Knights" }, "unread": 2, "last": 1792052237052 },
         {
-          "team":
-            {
-              "id": "anyway-heres-blunderwall",
-              "name": "Anyway, Here’s Blunderwall",
-              "flair": "people.baby-dark-skin-tone",
-            },
+          "team": { "id": "the-blunders-speak-for-themselves", "name": "The Blunders Speak for Themselves" },
           "unread": 2,
-          "last": 1791808941848,
+          "last": 1794518527232,
         },
-        { "team": { "id": "private-chess-club", "name": "Private Chess Club" }, "unread": 3, "last": 1791757736897 },
         {
           "team":
             {
-              "id": "the-nonspecific-allegation-gambit",
-              "name": "The Non-Specific Allegation Gambit",
-              "flair": "people.woman-and-man-holding-hands-dark-skin-tone",
-            },
-          "unread": 2,
-          "last": 1791504717034,
-        },
-        { "team": { "id": "open-chess-club", "name": "Open Chess Club" }, "unread": 2, "last": 1791419260927 },
-        {
-          "team":
-            {
-              "id": "magnus-would-be-embarrassed-to-lose-to-idiots-like-us",
-              "name": "Magnus would be embarrassed to lose to idiots like us",
-              "flair": "people.woman-medium-skin-tone-white-hair",
+              "id": "will-withdraw-after-round-3",
+              "name": "Will Withdraw After Round 3",
+              "flair": "food-drink.fried-shrimp",
             },
           "unread": 1,
-          "last": 1791127657395,
+          "last": 1793954210761,
         },
       ],
   }

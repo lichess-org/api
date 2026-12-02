@@ -1,62 +1,17 @@
 value:
   [
     {
-      "name": "lefonghua",
-      "title": "FM",
-      "id": "lefonghua",
-      "stream":
-        {
-          "service": "twitch",
-          "status": "Analyzing Viewers Games! | !analyze !lessons !plus | lichess.org",
-          "lang": "en",
-        },
-      "streamer":
-        {
-          "name": "Lefong Hua",
-          "headline": "FM Lefong Hua. Professional chess coach from Montreal, Canada.",
-          "twitch": "https://www.twitch.tv/lefonghua",
-          "image": "https://image.lichess.org/display?fmt=webp&h=350&op=thumbnail&path=lefonghua:streamer:lefonghua:Vr5ViPnv.jpg&w=350&sig=4dec7bb87631c83eb93b427fc24e4726582e6af0",
-        },
-    },
-    {
-      "name": "StellarChesss",
+      "name": "logozar",
       "title": "NM",
-      "id": "stellarchesss",
-      "stream": { "service": "twitch", "status": "Relax at lichess.org", "lang": "en" },
+      "id": "logozar",
+      "stream": { "service": "twitch", "status": '"Imagination in Chess" on lichess.org', "lang": "en" },
       "streamer":
         {
-          "name": "StellarChess",
-          "headline": "Competitive and entertaining content!",
-          "description": "My name is Sherif Khater a national master (self-taught) from USA. My experience relies on playing over the board tournaments since 1998 and going on over the course of 20 years. I have experience teaching in person among friends and others in the past 10 years. \r\n\r\n-USCF peak rating of 2304\r\n-USCF blitz peak rating of 2380\r\n-Beat IMs and FMs in USCF events\r\n-Drew IM Marc Esserman over the board\r\n\r\nI also have tremendous experience playing a lot of games online above 90k thousands (more in different sites in the past) and active chess streamer and gamer.",
-          "twitch": "https://www.twitch.tv/stellarchess",
-          "youtube": "https://www.youtube.com/channel/UChz11iN941Msw-txhbK28cQ/live",
-          "image": "https://image.lichess.org/display?fmt=webp&h=350&op=thumbnail&path=streamer:stellarchesss:S2yg03mE.webp&w=350&sig=a4f2b5b43151627f1d4b51d6fee34f96e7872716",
-        },
-    },
-    {
-      "name": "tkbtsxu",
-      "id": "tkbtsxu",
-      "stream": { "service": "twitch", "status": "practicing chess - !lichess.org", "lang": "en" },
-      "streamer":
-        {
-          "name": "tkbtsxu",
-          "headline": "Grinding chess on stream",
-          "description": "Ready? Let's go!\r\nJoin me with my journey to improve.",
-          "twitch": "https://www.twitch.tv/tkbtsxu",
-          "youtube": "https://www.youtube.com/channel/UCE7Epvr89s6NU17U9OeuVPA/live",
-          "image": "https://image.lichess.org/display?fmt=webp&h=350&op=thumbnail&path=tkbtsxu:streamer:tkbtsxu:BGFreAgy.jpg&w=350&sig=8ec1b36898ce3ee0c978b3a74d6e4dd36268feb1",
-        },
-    },
-    {
-      "name": "avocado_violet",
-      "id": "avocado_violet",
-      "stream": { "service": "twitch", "status": "AV Avocado VIolet | lichess.org", "lang": "en" },
-      "streamer":
-        {
-          "name": "avocado_violet",
-          "headline": "watch me ragebait you",
-          "twitch": "https://www.twitch.tv/avocado_violet",
-          "image": "https://image.lichess.org/display?fmt=webp&h=350&op=thumbnail&path=fLtwU4bs-_cV.webp&w=350&sig=bf98fdf0cacd0fc5da93e05c253e6224210a2018",
+          "name": "logozar",
+          "headline": "Fast Chess and Study",
+          "description": "Hi! I immersed into study as a teen to earn the NM title, and after a break from chess, I'm back to study, mainly to enjoy learning about chess and see how much improvement I can get, especially for my fast chess. Peaks around 2800 on chess.com for blitz and bullet, I play there more than on lichess, but I also play on lichess while streaming, to be highlighted here.",
+          "twitch": "https://www.twitch.tv/elijahlogozar",
+          "image": "https://image.lichess.org/display?fmt=webp&h=350&op=thumbnail&path=3hBCrZIzgAho.webp&w=350&sig=d977930419d61e05538d0bcba0332f92916ed007",
         },
     },
   ]

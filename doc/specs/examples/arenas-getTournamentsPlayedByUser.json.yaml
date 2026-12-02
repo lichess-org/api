@@ -2,19 +2,19 @@ value:
   {
     "tournament":
       {
-        "id": "HRNeqiBb",
+        "id": "7Dh4UC56",
         "createdBy": "taketaketakeapp",
         "system": "arena",
         "minutes": 120,
         "clock": { "limit": 180, "increment": 0 },
-        "rated": false,
-        "fullName": "TTT Test Arena",
-        "nbPlayers": 112,
+        "rated": true,
+        "fullName": "Square Jungle 8 Arena",
+        "nbPlayers": 2438,
         "variant": { "key": "standard", "short": "Std", "name": "Standard" },
-        "startsAt": 1790877600000,
-        "finishesAt": 1790884800000,
+        "startsAt": 1795633200000,
+        "finishesAt": 1795640400000,
         "status": 30,
         "perf": { "key": "blitz", "name": "Blitz", "position": 1, "icon": ")" },
       },
-    "player": { "games": 3, "score": 2, "rank": 68 },
+    "player": { "games": 8, "score": 6, "rank": 866 },
   }

@@ -3,23 +3,31 @@ value:
     "t": "featured",
     "d":
       {
-        "id": "uMfNoaRi",
+        "id": "mXuxtXDA",
         "orientation": "white",
         "players":
           [
             {
               "color": "white",
-              "user": { "name": "Heisenberg01", "title": "FM", "id": "heisenberg01" },
-              "rating": 3205,
+              "user": { "name": "Elfugitivo", "title": "GM", "id": "elfugitivo" },
+              "rating": 2959,
               "seconds": 60,
             },
             {
               "color": "black",
-              "user": { "name": "BandonioAnteras", "flair": "smileys.alien", "id": "bandonioanteras" },
-              "rating": 2938,
+              "user":
+                {
+                  "name": "Chess-Network",
+                  "title": "NM",
+                  "flair": "travel-places.globe-with-meridians",
+                  "patron": true,
+                  "patronColor": 10,
+                  "id": "chess-network",
+                },
+              "rating": 2872,
               "seconds": 60,
             },
           ],
-        "fen": "2kr3r/pp3pp1/2p1pnp1/q1np4/4P3/bP1P2P1/P1PNQPBP/BK1R3R w - - 8 15",
+        "fen": "1nr1q2r/pkp2p1p/1p2pPp1/nP2P3/Q1pP1RP1/P1N1B3/4K2P/R7 b - - 0 24",
       },
   }

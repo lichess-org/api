@@ -1,2 +1,11 @@
 value:
-  { "name": "Yulia", "title": "NM", "id": "yulia", "url": "https://lichess.org/@/Yulia", "joinedTeamAt": 1792241704904 }
+  {
+    "name": "Elena",
+    "title": "CM",
+    "flair": "people.baby-angel-medium-skin-tone",
+    "patron": true,
+    "patronColor": 1,
+    "id": "elena",
+    "url": "https://lichess.org/@/Elena",
+    "joinedTeamAt": 1795289858099,
+  }

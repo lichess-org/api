@@ -2,23 +2,23 @@ value:
   {
     "round":
       {
-        "id": "4O3WIBf0",
+        "id": "SNOPNYlX",
         "name": "Final Round",
         "slug": "final-round",
         "ongoing": true,
-        "startsAt": 1793058153233,
-        "url": "https://lichess.org/broadcast/knight-invitational/final-round/4O3WIBf0",
+        "startsAt": 1796185167242,
+        "url": "https://lichess.org/broadcast/knight-invitational/final-round/SNOPNYlX",
       },
     "tour":
       {
-        "id": "EUHb3ssn",
+        "id": "z0ySxJ2n",
         "name": "Knight Invitational",
         "slug": "knight-invitational",
         "info": {},
-        "createdAt": 1793058153135,
-        "url": "https://lichess.org/broadcast/knight-invitational/EUHb3ssn",
+        "createdAt": 1796185167148,
+        "url": "https://lichess.org/broadcast/knight-invitational/z0ySxJ2n",
         "tier": 5,
-        "dates": [1793061753147],
+        "dates": [1796188767157],
       },
     "study": { "writeable": true, "features": { "chat": true, "computer": true, "explorer": true } },
   }

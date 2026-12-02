@@ -1,12 +1,12 @@
 value:
   {
-    "id": "rd6H425E",
-    "games": [{ "id": "efC9e9X2", "white": "sai", "black": "nushi" }],
+    "id": "IBLWyMBe",
+    "games": [{ "id": "o8aMZJx0", "white": "sai", "black": "nushi" }],
     "variant": "standard",
     "rated": false,
-    "pairAt": 1793058153917,
+    "pairAt": 1796185167962,
     "startClocksAt": null,
-    "scheduledAt": 1793058153917,
-    "pairedAt": 1793058153937,
+    "scheduledAt": 1796185167962,
+    "pairedAt": 1796185167980,
     "clock": { "limit": 300, "increment": 0 },
   }

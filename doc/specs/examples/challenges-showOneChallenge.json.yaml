@@ -1,17 +1,15 @@
 value:
   {
-    "id": "izWCR8aa",
-    "url": "https://lichess.org/game/izWCR8aa",
+    "id": "RkKmi9nN",
+    "url": "https://lichess.org/game/RkKmi9nN",
     "status": "created",
-    "challenger": { "name": "Bobby", "flair": "symbols.left-luggage", "id": "bobby", "rating": 1648 },
+    "challenger": { "name": "Bobby", "id": "bobby", "rating": 1725 },
     "destUser":
       {
         "name": "Mary",
-        "flair": "people.man-in-steamy-room-medium-skin-tone",
-        "patron": true,
-        "patronColor": 1,
+        "flair": "activity.lichess-variant-antichess",
         "id": "mary",
-        "rating": 987,
+        "rating": 999,
         "provisional": true,
       },
     "variant": { "key": "standard", "name": "Standard", "short": "Std" },
@@ -19,7 +17,7 @@ value:
     "speed": "correspondence",
     "timeControl": { "type": "unlimited" },
     "color": "random",
-    "finalColor": "white",
+    "finalColor": "black",
     "perf": { "icon": "", "name": "Correspondence" },
     "direction": "in",
   }

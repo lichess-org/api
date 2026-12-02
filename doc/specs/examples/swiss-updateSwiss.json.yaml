@@ -1,8 +1,8 @@
 value:
   {
-    "id": "nogQS8kw",
+    "id": "P4QrxBfM",
     "createdBy": "mary",
-    "startsAt": "2026-10-26T23:52:41.347Z",
+    "startsAt": "2026-12-02T04:29:35.218Z",
     "name": "Weekly Swiss 2",
     "clock": { "limit": 300, "increment": 0 },
     "variant": "standard",
@@ -11,7 +11,7 @@ value:
     "nbPlayers": 0,
     "nbOngoing": 0,
     "status": "created",
-    "nextRound": { "at": "2026-10-26T23:52:41.347Z", "in": 600 },
+    "nextRound": { "at": "2026-12-02T04:29:35.218Z", "in": 600 },
     "verdicts": { "list": [], "accepted": true },
     "rated": true,
   }

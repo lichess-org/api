@@ -1,15 +1,15 @@
 value:
   [
     {
-      "id": "tNIsADH0",
+      "id": "KtXOM3E2",
       "rated": false,
       "variant": "standard",
       "speed": "blitz",
       "perf": "blitz",
-      "createdAt": 1793058158936,
+      "createdAt": 1796185172821,
       "status": 20,
       "statusName": "started",
-      "players": { "white": { "userId": "fatima", "rating": 1089 }, "black": { "userId": "iryna", "rating": 1861 } },
+      "players": { "white": { "userId": "fatima", "rating": 986 }, "black": { "userId": "iryna", "rating": 1785 } },
       "clock": { "initial": 300, "increment": 0 },
     },
   ]

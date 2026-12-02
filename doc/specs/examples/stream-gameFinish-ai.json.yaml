@@ -3,10 +3,10 @@ value:
     "type": "gameFinish",
     "game":
       {
-        "fullId": "kUhShhglBsE2",
-        "gameId": "kUhShhgl",
+        "fullId": "7Fg5Kb4151M8",
+        "gameId": "7Fg5Kb41",
         "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-        "color": "white",
+        "color": "black",
         "lastMove": "",
         "source": "ai",
         "status": { "id": 25, "name": "aborted" },
@@ -17,8 +17,8 @@ value:
         "hasMoved": false,
         "opponent": { "id": null, "username": "Stockfish level 1", "ai": 1 },
         "isMyTurn": false,
-        "rating": 2444,
+        "rating": 2283,
         "compat": { "bot": false, "board": true },
-        "id": "kUhShhgl",
+        "id": "7Fg5Kb41",
       },
   }

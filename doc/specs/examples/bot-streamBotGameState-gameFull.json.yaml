@@ -1,12 +1,12 @@
 value:
   {
-    "id": "bGpfV8Iv",
+    "id": "PKDb4v2U",
     "variant": { "key": "standard", "name": "Standard", "short": "Std" },
     "speed": "blitz",
     "perf": { "name": "Blitz" },
     "rated": false,
-    "createdAt": 1793058087963,
-    "white": { "id": "akeem", "name": "Akeem", "title": null, "rating": 1587 },
+    "createdAt": 1796185103036,
+    "white": { "id": "akeem", "name": "Akeem", "title": null, "rating": 1601, "provisional": true },
     "black": { "id": "bot0", "name": "Bot0", "title": "BOT", "rating": 1500, "provisional": true },
     "initialFen": "startpos",
     "clock": { "initial": 300000, "increment": 0 },

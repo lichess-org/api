@@ -1,6 +1,5 @@
 value:
   {
     "t": "fen",
-    "d":
-      { "fen": "2kr3r/pp3pp1/2p1pnp1/q1npP3/8/bP1P2P1/P1PNQPBP/BK1R3R b - - 0 15", "lm": "e4e5", "wc": 51, "bc": 53 },
+    "d": { "fen": "1nr4r/pkpq1p1p/1p2pPp1/nP2P3/Q1pP1RP1/P1N1B3/4K2P/R7 w - - 1 25", "lm": "e8d7", "wc": 27, "bc": 20 },
   }

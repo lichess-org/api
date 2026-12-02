@@ -1,21 +1,25 @@
 value:
   {
-    "id": "tNIsADH0",
+    "id": "KtXOM3E2",
     "rated": false,
     "variant": "standard",
     "speed": "blitz",
     "perf": "blitz",
-    "createdAt": 1793058158936,
-    "lastMoveAt": 1793058159166,
+    "createdAt": 1796185172821,
+    "lastMoveAt": 1796185173059,
     "status": "resign",
     "source": "friend",
     "players":
       {
-        "white": { "user": { "name": "Fatima", "patron": true, "patronColor": 1, "id": "fatima" }, "rating": 1089 },
+        "white":
+          {
+            "user": { "name": "Fatima", "flair": "people.man-astronaut-dark-skin-tone", "id": "fatima" },
+            "rating": 986,
+          },
         "black":
           {
-            "user": { "name": "Iryna", "flair": "people.woman-kneeling-facing-right-medium-skin-tone", "id": "iryna" },
-            "rating": 1861,
+            "user": { "name": "Iryna", "flair": "objects.key", "patron": true, "patronColor": 1, "id": "iryna" },
+            "rating": 1785,
           },
       },
     "winner": "black",

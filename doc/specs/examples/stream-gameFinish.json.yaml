@@ -3,8 +3,8 @@ value:
     "type": "gameFinish",
     "game":
       {
-        "fullId": "p8Jy2ayw91cB",
-        "gameId": "p8Jy2ayw",
+        "fullId": "iCy8DD3KxNmI",
+        "gameId": "iCy8DD3K",
         "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
         "color": "white",
         "lastMove": "e7e5",
@@ -15,13 +15,13 @@ value:
         "perf": "blitz",
         "rated": true,
         "hasMoved": true,
-        "opponent": { "id": "aaron", "username": "Aaron", "rating": 879, "ratingDiff": 25 },
+        "opponent": { "id": "aaron", "username": "Aaron", "rating": 889, "ratingDiff": 4 },
         "isMyTurn": false,
         "secondsLeft": 300,
         "winner": "black",
-        "rating": 784,
-        "ratingDiff": -19,
+        "rating": 775,
+        "ratingDiff": -6,
         "compat": { "bot": false, "board": true },
-        "id": "p8Jy2ayw",
+        "id": "iCy8DD3K",
       },
   }

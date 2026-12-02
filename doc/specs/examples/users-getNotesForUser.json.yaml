@@ -1,9 +1,9 @@
 value:
   [
     {
-      "from": { "name": "Bobby", "flair": "people.ballet-dancer-medium-skin-tone", "id": "bobby" },
-      "to": { "name": "Mary", "flair": "nature.crab", "id": "mary" },
+      "from": { "name": "Bobby", "id": "bobby" },
+      "to": { "name": "Mary", "flair": "activity.lichess-variant-antichess", "id": "mary" },
       "text": "this is a private note",
-      "date": 1789846005170,
+      "date": 1796185179213,
     },
   ]

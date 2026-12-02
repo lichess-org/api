@@ -4,9 +4,9 @@ value:
     "duels": [],
     "secondsToStart": 300,
     "standing": { "page": 1, "players": [] },
-    "id": "6Fu3I7Fe",
+    "id": "Pp3Kb37T",
     "createdBy": "bobby",
-    "startsAt": "2026-10-26T23:45:20.728Z",
+    "startsAt": "2026-12-02T04:22:16.045Z",
     "system": "arena",
     "fullName": "Updated Arena Arena",
     "minutes": 60,
@@ -18,8 +18,8 @@ value:
     "verdicts": { "list": [{ "condition": "Bot players are not allowed", "verdict": "ok" }], "accepted": true },
     "quote":
       {
-        "text": "The kings are an apt metaphor for human beings: utterly constrained by the rules of the game, defenseless against bombardment from all sides, able only to temporarily dodge disaster by moving one step in any direction.",
-        "author": "Jennifer duBois",
+        "text": "These are not pieces, they are men! For any man to walk into the line of fire will be one less man in your army to fight for you. Value every troop and use him wisely, throw him not to the dogs as he is there to serve his king.",
+        "author": "Jamie Walter Adams",
       },
     "myUsername": "Bobby",
   }

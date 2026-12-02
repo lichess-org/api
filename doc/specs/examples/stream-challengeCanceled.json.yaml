@@ -3,25 +3,25 @@ value:
     "type": "challengeCanceled",
     "challenge":
       {
-        "id": "pWdpCP3w",
-        "url": "https://lichess.org/game/pWdpCP3w",
+        "id": "Xx9R1VQk",
+        "url": "https://lichess.org/game/Xx9R1VQk",
         "status": "canceled",
         "challenger":
           {
             "name": "Elena",
-            "title": "IM",
-            "flair": "people.woman-health-worker-medium-light-skin-tone",
+            "title": "CM",
+            "flair": "people.baby-angel-medium-skin-tone",
             "patron": true,
             "patronColor": 1,
             "id": "elena",
-            "rating": 2252,
+            "rating": 2179,
           },
         "destUser":
           {
             "name": "Diego",
-            "flair": "people.man-standing-medium-skin-tone",
+            "flair": "people.woman-health-worker-light-skin-tone",
             "id": "diego",
-            "rating": 1915,
+            "rating": 1953,
             "online": true,
           },
         "variant": { "key": "standard", "name": "Standard", "short": "Std" },
@@ -29,7 +29,7 @@ value:
         "speed": "correspondence",
         "timeControl": { "type": "unlimited" },
         "color": "random",
-        "finalColor": "white",
+        "finalColor": "black",
         "perf": { "icon": "", "name": "Correspondence" },
       },
   }

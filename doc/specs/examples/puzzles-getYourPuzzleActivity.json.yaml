@@ -1,15 +1,15 @@
 value:
   {
-    "date": 1793058159900,
-    "win": true,
+    "date": 1796166880580,
+    "win": false,
     "puzzle":
       {
-        "id": "0haqU",
-        "rating": 1167,
-        "plays": 24913,
-        "solution": ["d4d3", "e4c5", "d3c2", "c5b7", "c2c1q"],
-        "themes": ["endgame", "advancedPawn", "crushing", "long", "promotion", "discoveredAttack"],
-        "fen": "6k1/1q3p2/5prp/2b5/3pN3/1PP2P1P/2Q1R1P1/6K1 b - - 0 1",
-        "lastMove": "f2f3",
+        "id": "1XuvU",
+        "rating": 2187,
+        "plays": 26463,
+        "solution": ["e3h3", "c4d3", "h3d3"],
+        "themes": ["middlegame", "short", "crushing"],
+        "fen": "r4r2/1pp2p1k/p2p3p/b2n1P2/2qP2Q1/2P1R3/P4PPP/2R4K w - - 1 1",
+        "lastMove": "f4d5",
       },
   }

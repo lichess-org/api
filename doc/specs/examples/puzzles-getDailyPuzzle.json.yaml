@@ -2,26 +2,26 @@ value:
   {
     "game":
       {
-        "id": "FyCFwzjd",
+        "id": "wpKO78RW",
         "perf": { "key": "blitz", "name": "Blitz" },
         "rated": true,
         "players":
           [
-            { "name": "h21", "id": "h21", "color": "white", "rating": 1974 },
-            { "name": "ratomir", "flair": "nature.bat", "id": "ratomir", "color": "black", "rating": 1954 },
+            { "name": "MikhailAdelberg", "id": "mikhailadelberg", "color": "white", "rating": 1535 },
+            { "name": "xag3r", "id": "xag3r", "color": "black", "rating": 1632 },
           ],
-        "pgn": "d4 Nf6 Bg5 d5 Nf3 e6 e3 Nbd7 Bd3 Bd6 O-O O-O Nbd2 c6 Rc1 Re8 c3 e5 dxe5 Nxe5 Nxe5 Bxe5 Bb1 Bxh2+",
-        "clock": "3+2",
+        "pgn": "e4 e6 d4 d5 exd5 Qxd5 Nc3 Bb4 Bd2 Bxc3 Bxc3 Nf6 Nf3 Nc6 Be2 Ne4 O-O Nxc3 bxc3 O-O Qd3 Ne7 Ne5 Ng6 c4 Qd6 c5 Nxe5 cxd6 Nxd3 Bxd3 cxd6 Rab1 b6 Be4 Rb8 c3 d5 Bd3 Bd7 Rfe1 a5 Re3 f6 Rh3 h6 Re1 e5 Rh4 e4 Bc2 f5 Bb3 Be6 Re3 f4 Re2 Rbc8 Rc2 Ra8 Re2 a4 Bc2 b5 f3 e3 g3 fxg3 hxg3 Rxf3 Kg2 Raf8 Rf4 Rf2+",
+        "clock": "5+0",
       },
     "puzzle":
       {
-        "id": "m5n0s",
-        "rating": 1957,
-        "plays": 85080,
-        "solution": ["g1h2", "f6g4", "d1g4", "c8g4", "g5d8"],
-        "themes": ["opening", "advantage", "long", "hangingPiece"],
-        "fen": "r1bqr1k1/pp3ppp/2p2n2/3p2B1/8/2P1P3/PP1N1PPb/1BRQ1RK1 w - - 0 1",
-        "lastMove": "e5h2",
-        "initialPly": 23,
+        "id": "hXNHy",
+        "rating": 1728,
+        "plays": 57448,
+        "solution": ["e2f2", "e3f2", "c2h7", "g8h7", "f4f8"],
+        "themes": ["endgame", "long", "deflection", "advantage"],
+        "fen": "5rk1/6p1/4b2p/1p1p4/p2P1R2/2P1p1P1/P1B1RrK1/8 w - - 1 1",
+        "lastMove": "f3f2",
+        "initialPly": 73,
       },
   }

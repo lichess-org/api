@@ -1,13 +1,13 @@
 value:
   {
-    "id": "qP8XaFtN",
+    "id": "umaa1cYl",
     "variant": { "key": "standard", "name": "Standard", "short": "Std" },
     "speed": "blitz",
     "perf": { "name": "Blitz" },
     "rated": false,
-    "createdAt": 1793058022546,
-    "white": { "id": "kenneth", "name": "Kenneth", "title": null, "rating": 566 },
-    "black": { "id": "salma", "name": "Salma", "title": null, "rating": 662 },
+    "createdAt": 1796185037532,
+    "white": { "id": "kenneth", "name": "Kenneth", "title": null, "rating": 716 },
+    "black": { "id": "salma", "name": "Salma", "title": null, "rating": 752, "provisional": true },
     "initialFen": "startpos",
     "clock": { "initial": 300000, "increment": 0 },
     "type": "gameFull",

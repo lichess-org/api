@@ -1,11 +1,12 @@
 value:
   [
+    { "name": "Mary", "flair": "activity.lichess-variant-antichess", "id": "mary" },
     {
-      "name": "Mary",
-      "flair": "people.man-in-steamy-room-medium-skin-tone",
+      "name": "Ana",
+      "title": "IM",
+      "flair": "people.man-gesturing-ok-dark-skin-tone",
       "patron": true,
       "patronColor": 1,
-      "id": "mary",
+      "id": "ana",
     },
-    { "name": "Ana", "title": "WNM", "flair": "people.woman-getting-massage-medium-skin-tone", "id": "ana" },
   ]
