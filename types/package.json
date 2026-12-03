@@ -16,6 +16,6 @@
   "devDependencies": {
     "openapi-typescript": "^7.13.0",
     "oxfmt": "^0.81.0",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   }
 }
