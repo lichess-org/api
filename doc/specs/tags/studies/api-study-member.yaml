@@ -1,0 +1,36 @@
+get:
+  operationId: studyListMember
+  summary: List studies I contribute to
+  description: |
+    Get metadata (name and dates) of the studies the logged in user is a member of, but does not own.
+    This is the list of the "Studies I contribute to" tab of the website: studies the user owns are not included,
+    use [List studies of a user](#tag/studies/GET/api/study/by/{username}) for those.
+    Public, unlisted, and private studies are included.
+    Studies are streamed as [ndjson](#description/streaming-with-nd-json).
+  tags:
+    - Studies
+  security:
+    - OAuth2: ["study:read"]
+  parameters:
+    - in: query
+      name: topics
+      description: Include the list of topics for each study
+      schema:
+        type: boolean
+        default: false
+  responses:
+    "200":
+      description: The list of studies.
+      headers:
+        Access-Control-Allow-Origin:
+          schema:
+            type: string
+            default: "'*'"
+      content:
+        application/x-ndjson:
+          schema:
+            $ref: "../../schemas/StudyMetadata.yaml"
+
+          examples:
+            default:
+              $ref: "../../examples/studies-listStudiesOfUser.json.yaml"
