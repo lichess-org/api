@@ -24,6 +24,12 @@ post:
             text:
               type: string
               example: "Thank you for the game!"
+            destToken:
+              type: string
+              description: |
+                Optional oauth token of the user you are sending a message to.
+                It proves you have some kind of relationship with the user, and increases the chances of message delivery.
+              example: "lip_nqFyDraL8oe34LmicVpgYM6LP7YisyRU"
           required:
             - text
   responses:
