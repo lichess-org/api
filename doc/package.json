@@ -4,9 +4,9 @@
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "devDependencies": {
-    "@redocly/cli": "^2.86.0",
+    "@redocly/cli": "^2.87.0",
     "@scalar/api-reference": "^1.86.1",
-    "@scalar/cli": "^2.25.1",
+    "@scalar/cli": "^2.25.2",
     "@stoplight/spectral-cli": "^6.17.1",
     "@stoplight/spectral-rulesets": "^1.23.1",
     "oxfmt": "^0.81.0",
