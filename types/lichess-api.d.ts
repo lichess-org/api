@@ -13599,6 +13599,12 @@ export interface operations {
         "application/x-www-form-urlencoded": {
           /** @example Thank you for the game! */
           text: string;
+          /**
+           * @description Optional oauth token of the user you are sending a message to.
+           *     It proves you have some kind of relationship with the user, and increases the chances of message delivery.
+           * @example lip_nqFyDraL8oe34LmicVpgYM6LP7YisyRU
+           */
+          destToken?: string;
         };
       };
     };
