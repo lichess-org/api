@@ -1,7 +1,10 @@
 { pkgs, lib, config, inputs, ... }:
 
 {
-  packages = [ pkgs.git ];
+  packages = [
+    pkgs.gh
+    pkgs.git
+  ];
 
   languages = {
     javascript = {
