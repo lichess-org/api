@@ -1626,6 +1626,30 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
+  "/api/study/member": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    /**
+     * List studies I contribute to
+     * @description Get metadata (name and dates) of the studies the logged in user is a member of, but does not own.
+     *     This is the list of the "Studies I contribute to" tab of the website: studies the user owns are not included,
+     *     use [List studies of a user](#tag/studies/GET/api/study/by/{username}) for those.
+     *     Public, unlisted, and private studies are included.
+     *     Studies are streamed as [ndjson](#description/streaming-with-nd-json).
+     */
+    get: operations["studyListMember"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
   "/api/study/{studyId}/{chapterId}": {
     parameters: {
       query?: never;
@@ -10430,6 +10454,30 @@ export interface operations {
         /** @description The user whose studies we list */
         username: string;
       };
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description The list of studies. */
+      200: {
+        headers: {
+          "Access-Control-Allow-Origin"?: string;
+          [name: string]: unknown;
+        };
+        content: {
+          "application/x-ndjson": components["schemas"]["StudyMetadata"];
+        };
+      };
+    };
+  };
+  studyListMember: {
+    parameters: {
+      query?: {
+        /** @description Include the list of topics for each study */
+        topics?: boolean;
+      };
+      header?: never;
+      path?: never;
       cookie?: never;
     };
     requestBody?: never;
