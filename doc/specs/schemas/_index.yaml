@@ -199,14 +199,17 @@ BroadcastMyRound:
 BroadcastByUser:
   $ref: "./BroadcastByUser.yaml"
 
-OpeningExplorerMasters:
-  $ref: "./OpeningExplorerMasters.yaml"
-
 OpeningExplorerLichess:
   $ref: "./OpeningExplorerLichess.yaml"
 
+OpeningExplorerMasters:
+  $ref: "./OpeningExplorerMasters.yaml"
+
 OpeningExplorerPlayer:
   $ref: "./OpeningExplorerPlayer.yaml"
+
+OpeningExplorerBroadcasts:
+  $ref: "./OpeningExplorerBroadcasts.yaml"
 
 TablebaseJson:
   $ref: "./TablebaseJson.yaml"

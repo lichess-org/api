@@ -25,6 +25,7 @@ value:
           "game":
             {
               "id": "1EErB5jc",
+              "url": "/import/master/1EErB5jc/white",
               "winner": "black",
               "black": { "name": "Dobrov, Vladimir", "rating": 2515 },
               "white": { "name": "Drozdovskij, Yuri", "rating": 2509 },
@@ -39,6 +40,7 @@ value:
         {
           "uci": "c6d5",
           "id": "kN6d9l2i",
+          "url": "/import/master/kN6d9l2i/white",
           "winner": "black",
           "black": { "name": "Anand, V.", "rating": 2785 },
           "white": { "name": "Carlsen, M.", "rating": 2881 },
@@ -48,6 +50,7 @@ value:
         {
           "uci": "c6d5",
           "id": "qeYPJL2y",
+          "url": "/import/master/qeYPJL2y/white",
           "winner": "white",
           "black": { "name": "Carlsen, M.", "rating": 2843 },
           "white": { "name": "So, W.", "rating": 2778 },
@@ -57,6 +60,7 @@ value:
         {
           "uci": "c6d5",
           "id": "VpWYyv3g",
+          "url": "/import/master/VpWYyv3g/white",
           "winner": null,
           "black": { "name": "Carlsen, M..", "rating": 2847 },
           "white": { "name": "So, W..", "rating": 2770 },
@@ -66,6 +70,7 @@ value:
         {
           "uci": "c6d5",
           "id": "nlh6QPSg",
+          "url": "/import/master/nlh6QPSg/white",
           "winner": "white",
           "black": { "name": "Vachier Lagrave, Maxime", "rating": 2778 },
           "white": { "name": "Caruana, Fabiano", "rating": 2835 },
@@ -75,6 +80,7 @@ value:
         {
           "uci": "c6d5",
           "id": "IYy7abvG",
+          "url": "/import/master/IYy7abvG/white",
           "winner": "black",
           "black": { "name": "Caruana, Fabiano", "rating": 2835 },
           "white": { "name": "So, Wesley", "rating": 2770 },
@@ -84,6 +90,7 @@ value:
         {
           "uci": "c6d5",
           "id": "sKEBcLbM",
+          "url": "/import/master/sKEBcLbM/white",
           "winner": null,
           "black": { "name": "Carlsen, M.", "rating": 2832 },
           "white": { "name": "Grischuk, A.", "rating": 2761 },
@@ -93,6 +100,7 @@ value:
         {
           "uci": "c6d5",
           "id": "ambcPQzJ",
+          "url": "/import/master/ambcPQzJ/white",
           "winner": "white",
           "black": { "name": "Nakamura, Hikaru", "rating": 2775 },
           "white": { "name": "Aronian, Levon", "rating": 2813 },
@@ -102,6 +110,7 @@ value:
         {
           "uci": "c6d5",
           "id": "7x23lu2J",
+          "url": "/import/master/7x23lu2J/white",
           "winner": "black",
           "black": { "name": "Karjakin, Sergey", "rating": 2771 },
           "white": { "name": "Aronian, L.", "rating": 2815 },
@@ -111,6 +120,7 @@ value:
         {
           "uci": "c6d5",
           "id": "FLar3fv2",
+          "url": "/import/master/FLar3fv2/white",
           "winner": "white",
           "black": { "name": "Duda, Jan Krzysztof", "rating": 2757 },
           "white": { "name": "Caruana, Fabiano", "rating": 2828 },
@@ -120,6 +130,7 @@ value:
         {
           "uci": "c6d5",
           "id": "mOtWn31m",
+          "url": "/import/master/mOtWn31m/white",
           "winner": "black",
           "black": { "name": "Nakamura, Hi", "rating": 2804 },
           "white": { "name": "Caruana, F.", "rating": 2776 },
@@ -129,6 +140,7 @@ value:
         {
           "uci": "c6d5",
           "id": "2O6imBL4",
+          "url": "/import/master/2O6imBL4/white",
           "winner": "black",
           "black": { "name": "Aronian, L.", "rating": 2764 },
           "white": { "name": "Mamedyarov, S.", "rating": 2808 },
@@ -138,6 +150,7 @@ value:
         {
           "uci": "c6d5",
           "id": "4DG6brd6",
+          "url": "/import/master/4DG6brd6/white",
           "winner": null,
           "black": { "name": "Caruana, Fabiano", "rating": 2835 },
           "white": { "name": "Nakamura, Hikaru", "rating": 2736 },
@@ -147,6 +160,7 @@ value:
         {
           "uci": "c6d5",
           "id": "LNwpnUi7",
+          "url": "/import/master/LNwpnUi7/white",
           "winner": null,
           "black": { "name": "Vachier Lagrave, M.", "rating": 2779 },
           "white": { "name": "Nakamura, Hi", "rating": 2777 },
@@ -156,6 +170,7 @@ value:
         {
           "uci": "c6d5",
           "id": "f7QMeZlL",
+          "url": "/import/master/f7QMeZlL/white",
           "winner": "black",
           "black": { "name": "Carlsen, M.", "rating": 2840 },
           "white": { "name": "Vallejo Pons, F.", "rating": 2711 },
@@ -165,6 +180,7 @@ value:
         {
           "uci": "c6d5",
           "id": "vZzIG6Vo",
+          "url": "/import/master/vZzIG6Vo/white",
           "winner": "white",
           "black": { "name": "Nakamura, Hikaru", "rating": 2774 },
           "white": { "name": "Ivanchuk, Vassily", "rating": 2776 },
