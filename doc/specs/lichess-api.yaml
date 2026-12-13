@@ -799,17 +799,20 @@ paths:
   /api/token/test:
     $ref: "./tags/oauth/api-token-test.yaml"
 
+  /lichess:
+    $ref: "./tags/openingexplorer/lichess.yaml"
+
   /masters:
     $ref: "./tags/openingexplorer/masters.yaml"
 
-  /lichess:
-    $ref: "./tags/openingexplorer/lichess.yaml"
+  /masters/pgn/{gameId}:
+    $ref: "./tags/openingexplorer/masters-pgn-gameId.yaml"
 
   /player:
     $ref: "./tags/openingexplorer/player.yaml"
 
-  /masters/pgn/{gameId}:
-    $ref: "./tags/openingexplorer/masters-pgn-gameId.yaml"
+  /broadcasts:
+    $ref: "./tags/openingexplorer/broadcasts.yaml"
 
   /standard:
     $ref: "./tags/tablebase/standard.yaml"

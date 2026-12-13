@@ -1,0 +1,45 @@
+type: object
+
+properties:
+  url:
+    type: string
+  winner:
+    oneOf:
+      - $ref: "./GameColor.yaml"
+      - type: "null"
+  speed:
+    $ref: "./Speed.yaml"
+    description: Speed, if it could be determined from the broadcast
+  white:
+    $ref: "./OpeningExplorerBroadcastsGamePlayer.yaml"
+  black:
+    $ref: "./OpeningExplorerBroadcastsGamePlayer.yaml"
+  year:
+    type: integer
+  month:
+    type: [string, "null"]
+    description: Month of the game, if known
+  event:
+    type: [string, "null"]
+    description: Event tag of the game, null if unknown
+  site:
+    type: [string, "null"]
+    description: Site tag of the game, null if unknown
+  round:
+    type: [string, "null"]
+    description: Round tag of the game, null if unknown
+  broadcastName:
+    type: string
+    description: Name of the broadcast
+
+required:
+  - url
+  - winner
+  - white
+  - black
+  - year
+  - month
+  - event
+  - site
+  - round
+  - broadcastName

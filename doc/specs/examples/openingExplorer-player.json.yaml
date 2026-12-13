@@ -60,6 +60,7 @@ value:
           "game":
             {
               "id": "9vA24xBn",
+              "url": "/game/9vA24xBn",
               "winner": "black",
               "speed": "bullet",
               "mode": "rated",
@@ -81,6 +82,7 @@ value:
           "game":
             {
               "id": "zyI4GGKv",
+              "url": "/game/zyI4GGKv",
               "winner": "white",
               "speed": "bullet",
               "mode": "rated",
@@ -97,6 +99,7 @@ value:
         {
           "uci": "c2c4",
           "id": "ycZbWQZO",
+          "url": "/game/ycZbWQZO",
           "winner": "white",
           "speed": "bullet",
           "mode": "rated",

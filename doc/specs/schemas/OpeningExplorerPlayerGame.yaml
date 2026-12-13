@@ -3,6 +3,9 @@ type: object
 properties:
   id:
     type: string
+  url:
+    type: string
+    description: Path of the game on lichess.org, `/game/{id}`
   winner:
     oneOf:
       - $ref: "./GameColor.yaml"
@@ -25,6 +28,7 @@ properties:
 
 required:
   - id
+  - url
   - winner
   - speed
   - mode

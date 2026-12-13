@@ -131,6 +131,7 @@ value:
         {
           "uci": "c6d5",
           "id": "PFRcQXaV",
+          "url": "/game/PFRcQXaV",
           "winner": "white",
           "speed": "bullet",
           "mode": "rated",
@@ -142,6 +143,7 @@ value:
         {
           "uci": "c6d5",
           "id": "1Eu0KMO6",
+          "url": "/game/1Eu0KMO6",
           "winner": "white",
           "speed": "blitz",
           "mode": "rated",
@@ -153,6 +155,7 @@ value:
         {
           "uci": "c6d5",
           "id": "Oykwl4gi",
+          "url": "/game/Oykwl4gi",
           "winner": "white",
           "speed": "blitz",
           "mode": "rated",
@@ -164,6 +167,7 @@ value:
         {
           "uci": "c6d5",
           "id": "ayG0PtAu",
+          "url": "/game/ayG0PtAu",
           "winner": "black",
           "speed": "bullet",
           "mode": "rated",
@@ -178,6 +182,7 @@ value:
         {
           "uci": "g8f6",
           "id": "EqJcFS1j",
+          "url": "/game/EqJcFS1j",
           "winner": "white",
           "speed": "ultraBullet",
           "mode": "rated",
@@ -189,6 +194,7 @@ value:
         {
           "uci": "c6d5",
           "id": "Z8bSC15J",
+          "url": "/game/Z8bSC15J",
           "winner": "black",
           "speed": "rapid",
           "mode": "rated",
@@ -200,6 +206,7 @@ value:
         {
           "uci": "c6d5",
           "id": "IGCORYDn",
+          "url": "/game/IGCORYDn",
           "winner": null,
           "speed": "rapid",
           "mode": "rated",

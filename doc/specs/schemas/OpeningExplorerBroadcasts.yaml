@@ -1,0 +1,103 @@
+type: object
+
+properties:
+  opening:
+    oneOf:
+      - $ref: "./OpeningExplorerOpening.yaml"
+      - type: "null"
+  white:
+    type: integer
+  draws:
+    type: integer
+  black:
+    type: integer
+  moves:
+    type: array
+    items:
+      type: object
+      properties:
+        uci:
+          type: string
+        san:
+          type: string
+        averageRating:
+          type: integer
+          description: Average rating of the players making the move, unless `player` is given
+        averageOpponentRating:
+          type: integer
+          description: Average rating of the opponents of `player`, if given
+        performance:
+          type: integer
+          description: Performance rating of `player`, if given
+        white:
+          type: integer
+        draws:
+          type: integer
+        black:
+          type: integer
+        game:
+          oneOf:
+            - $ref: "./OpeningExplorerBroadcastsGame.yaml"
+            - type: "null"
+        opening:
+          oneOf:
+            - $ref: "./OpeningExplorerOpening.yaml"
+            - type: "null"
+      required:
+        - uci
+        - san
+        - white
+        - draws
+        - black
+        - game
+        - opening
+  topGames:
+    type: array
+    items:
+      allOf:
+        - type: object
+          properties:
+            uci:
+              type: string
+          required:
+            - uci
+        - $ref: "./OpeningExplorerBroadcastsGame.yaml"
+  recentGames:
+    type: array
+    items:
+      allOf:
+        - type: object
+          properties:
+            uci:
+              type: string
+          required:
+            - uci
+        - $ref: "./OpeningExplorerBroadcastsGame.yaml"
+  history:
+    description: Only with `history=true`
+    type: array
+    items:
+      type: object
+      properties:
+        month:
+          type: string
+        white:
+          type: integer
+        draws:
+          type: integer
+        black:
+          type: integer
+      required:
+        - month
+        - white
+        - draws
+        - black
+
+required:
+  - opening
+  - white
+  - draws
+  - black
+  - moves
+  - topGames
+  - recentGames
