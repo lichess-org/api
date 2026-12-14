@@ -3916,6 +3916,30 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
+  "/lichess": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    /**
+     * Lichess games
+     * @description **Endpoint: <https://explorer.lichess.org/lichess>**
+     *
+     *     Aggregated rated games from all Lichess players.
+     *
+     *     Example: `curl https://explorer.lichess.org/lichess?variant=standard&speeds=blitz,rapid,classical&ratings=2200,2500&fen=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR%20w%20KQkq%20-%200%201`
+     */
+    get: operations["openingExplorerLichess"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
   "/masters": {
     parameters: {
       query?: never;
@@ -3938,7 +3962,7 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
-  "/lichess": {
+  "/masters/pgn/{gameId}": {
     parameters: {
       query?: never;
       header?: never;
@@ -3946,14 +3970,12 @@ export interface paths {
       cookie?: never;
     };
     /**
-     * Lichess games
-     * @description **Endpoint: <https://explorer.lichess.org/lichess>**
+     * OTB master game
+     * @description **Endpoint: `https://explorer.lichess.org/masters/pgn/{gameId}`**
      *
-     *     Aggregated rated games from all Lichess players.
-     *
-     *     Example: `curl https://explorer.lichess.org/lichess?variant=standard&speeds=blitz,rapid,classical&ratings=2200,2500&fen=rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR%20w%20KQkq%20-%200%201`
+     *     Example: `curl https://explorer.lichess.org/masters/pgn/aAbqI4ey`
      */
-    get: operations["openingExplorerLichess"];
+    get: operations["openingExplorerMasterGame"];
     put?: never;
     post?: never;
     delete?: never;
@@ -3994,7 +4016,7 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
-  "/masters/pgn/{gameId}": {
+  "/broadcasts": {
     parameters: {
       query?: never;
       header?: never;
@@ -4002,12 +4024,28 @@ export interface paths {
       cookie?: never;
     };
     /**
-     * OTB master game
-     * @description **Endpoint: `https://explorer.lichess.org/masters/pgn/{gameId}`**
+     * Broadcast games (experimental)
+     * @description **Endpoint: <https://explorer.lichess.org/broadcasts>**
      *
-     *     Example: `curl https://explorer.lichess.org/masters/pgn/aAbqI4ey`
+     *     > [!warning]
+     *     > Experimental: the database, parameters and responses may still change.
+     *
+     *     Over-the-board games relayed by [Lichess broadcasts](https://lichess.org/broadcast).
+     *
+     *     Speeds come from the free-form time controls of the broadcasts, where
+     *     they can be determined (games without a known speed are only included
+     *     when not filtering by speed). Ratings are those of the broadcasts,
+     *     mostly FIDE ratings.
+     *
+     *     With `player` and `color`, only the games of the player with that FIDE
+     *     id and color are included. Moves then have the average rating of the
+     *     opponents and the performance of the player instead of the average
+     *     rating of the movers, and `ratings` filters by the rating of the
+     *     opponents. Unrated opponents count as 1500.
+     *
+     *     Example: `curl https://explorer.lichess.org/broadcasts?speeds=classical&ratings=2500&play=e2e4,c7c5`
      */
-    get: operations["openingExplorerMasterGame"];
+    get: operations["openingExplorerBroadcasts"];
     put?: never;
     post?: never;
     delete?: never;
@@ -6684,36 +6722,10 @@ export interface components {
       title?: string;
       rating: number;
     };
-    OpeningExplorerMastersGame: {
-      id: string;
-      winner: components["schemas"]["GameColor"] | null;
-      white: components["schemas"]["OpeningExplorerGamePlayer"];
-      black: components["schemas"]["OpeningExplorerGamePlayer"];
-      year: number;
-      /** @description Month of the game, if known */
-      month: string | null;
-    };
-    OpeningExplorerMasters: {
-      opening: components["schemas"]["OpeningExplorerOpening"] | null;
-      white: number;
-      draws: number;
-      black: number;
-      moves: {
-        uci: string;
-        san: string;
-        averageRating: number;
-        white: number;
-        draws: number;
-        black: number;
-        game: components["schemas"]["OpeningExplorerMastersGame"] | null;
-        opening: components["schemas"]["OpeningExplorerOpening"] | null;
-      }[];
-      topGames: ({
-        uci: string;
-      } & components["schemas"]["OpeningExplorerMastersGame"])[];
-    };
     OpeningExplorerLichessGame: {
       id: string;
+      /** @description Path of the game on lichess.org, `/game/{id}` */
+      url: string;
       winner: components["schemas"]["GameColor"] | null;
       speed?: components["schemas"]["Speed"];
       /** @enum {string} */
@@ -6752,8 +6764,46 @@ export interface components {
         black: number;
       }[];
     };
+    OpeningExplorerMastersGame: {
+      id: string;
+      /** @description Path of the game on lichess.org, `/import/master/{id}/white` */
+      url: string;
+      winner: components["schemas"]["GameColor"] | null;
+      white: components["schemas"]["OpeningExplorerGamePlayer"];
+      black: components["schemas"]["OpeningExplorerGamePlayer"];
+      year: number;
+      /** @description Month of the game, if known */
+      month: string | null;
+      /** @description Event tag of the game, null if unknown */
+      event?: string | null;
+      /** @description Site tag of the game, null if unknown */
+      site?: string | null;
+      /** @description Round tag of the game, null if unknown */
+      round?: string | null;
+    };
+    OpeningExplorerMasters: {
+      opening: components["schemas"]["OpeningExplorerOpening"] | null;
+      white: number;
+      draws: number;
+      black: number;
+      moves: {
+        uci: string;
+        san: string;
+        averageRating: number;
+        white: number;
+        draws: number;
+        black: number;
+        game: components["schemas"]["OpeningExplorerMastersGame"] | null;
+        opening: components["schemas"]["OpeningExplorerOpening"] | null;
+      }[];
+      topGames: ({
+        uci: string;
+      } & components["schemas"]["OpeningExplorerMastersGame"])[];
+    };
     OpeningExplorerPlayerGame: {
       id: string;
+      /** @description Path of the game on lichess.org, `/game/{id}` */
+      url: string;
       winner: components["schemas"]["GameColor"] | null;
       speed: components["schemas"]["Speed"];
       /** @enum {string} */
@@ -6784,6 +6834,68 @@ export interface components {
       recentGames: ({
         uci: string;
       } & components["schemas"]["OpeningExplorerPlayerGame"])[];
+    };
+    OpeningExplorerBroadcastsGamePlayer: {
+      name: string;
+      /** @description Title of the player, if any */
+      title?: string;
+      /** @description FIDE id of the player, if known */
+      fideId?: number;
+      /** @description Rating of the player, if known (mostly FIDE ratings) */
+      rating: number | null;
+    };
+    OpeningExplorerBroadcastsGame: {
+      url: string;
+      winner: components["schemas"]["GameColor"] | null;
+      /** @description Speed, if it could be determined from the broadcast */
+      speed?: components["schemas"]["Speed"];
+      white: components["schemas"]["OpeningExplorerBroadcastsGamePlayer"];
+      black: components["schemas"]["OpeningExplorerBroadcastsGamePlayer"];
+      year: number;
+      /** @description Month of the game, if known */
+      month: string | null;
+      /** @description Event tag of the game, null if unknown */
+      event: string | null;
+      /** @description Site tag of the game, null if unknown */
+      site: string | null;
+      /** @description Round tag of the game, null if unknown */
+      round: string | null;
+      /** @description Name of the broadcast */
+      broadcastName: string;
+    };
+    OpeningExplorerBroadcasts: {
+      opening: components["schemas"]["OpeningExplorerOpening"] | null;
+      white: number;
+      draws: number;
+      black: number;
+      moves: {
+        uci: string;
+        san: string;
+        /** @description Average rating of the players making the move, unless `player` is given */
+        averageRating?: number;
+        /** @description Average rating of the opponents of `player`, if given */
+        averageOpponentRating?: number;
+        /** @description Performance rating of `player`, if given */
+        performance?: number;
+        white: number;
+        draws: number;
+        black: number;
+        game: components["schemas"]["OpeningExplorerBroadcastsGame"] | null;
+        opening: components["schemas"]["OpeningExplorerOpening"] | null;
+      }[];
+      topGames: ({
+        uci: string;
+      } & components["schemas"]["OpeningExplorerBroadcastsGame"])[];
+      recentGames: ({
+        uci: string;
+      } & components["schemas"]["OpeningExplorerBroadcastsGame"])[];
+      /** @description Only with `history=true` */
+      history?: {
+        month: string;
+        white: number;
+        draws: number;
+        black: number;
+      }[];
     };
     TablebaseMove: {
       uci: string;
@@ -14128,65 +14240,6 @@ export interface operations {
       };
     };
   };
-  openingExplorerMaster: {
-    parameters: {
-      query?: {
-        /**
-         * @description X-FEN of the root position
-         * @example rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
-         */
-        fen?: string;
-        /**
-         * @description Comma separated sequence of legal moves in UCI notation.
-         *     Play additional moves starting from `fen`.
-         *     Required to find an opening name, if `fen` is not an exact match
-         *     for a named position.
-         * @example d2d4,d7d5,c2c4,c7c6,c4d5
-         */
-        play?: string;
-        /**
-         * @description Include only games from this month or later: `YYYY-MM`, or `YYYY`
-         *     for January of that year
-         */
-        since?: string;
-        /**
-         * @description Include only games from this month or earlier: `YYYY-MM`, or `YYYY`
-         *     for December of that year
-         */
-        until?: string;
-        /** @description Number of most common moves to display */
-        moves?: number;
-        /** @description Number of top games to display */
-        topGames?: number;
-      };
-      header?: never;
-      path?: never;
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description Opening statistics and game references for the position. */
-      200: {
-        headers: {
-          "Access-Control-Allow-Origin"?: string;
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["OpeningExplorerMasters"];
-        };
-      };
-      /** @description Invalid parameters, position or moves. */
-      400: {
-        headers: {
-          [name: string]: unknown;
-        };
-        content: {
-          /** @example bad request: illegal move e2e5: illegal uci move */
-          "text/plain": string;
-        };
-      };
-    };
-  };
   openingExplorerLichess: {
     parameters: {
       query?: {
@@ -14266,6 +14319,97 @@ export interface operations {
         };
         content: {
           /** @example bad request: illegal move e2e5: illegal uci move */
+          "text/plain": string;
+        };
+      };
+    };
+  };
+  openingExplorerMaster: {
+    parameters: {
+      query?: {
+        /**
+         * @description X-FEN of the root position
+         * @example rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+         */
+        fen?: string;
+        /**
+         * @description Comma separated sequence of legal moves in UCI notation.
+         *     Play additional moves starting from `fen`.
+         *     Required to find an opening name, if `fen` is not an exact match
+         *     for a named position.
+         * @example d2d4,d7d5,c2c4,c7c6,c4d5
+         */
+        play?: string;
+        /**
+         * @description Include only games from this month or later: `YYYY-MM`, or `YYYY`
+         *     for January of that year
+         */
+        since?: string;
+        /**
+         * @description Include only games from this month or earlier: `YYYY-MM`, or `YYYY`
+         *     for December of that year
+         */
+        until?: string;
+        /** @description Number of most common moves to display */
+        moves?: number;
+        /** @description Number of top games to display */
+        topGames?: number;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description Opening statistics and game references for the position. */
+      200: {
+        headers: {
+          "Access-Control-Allow-Origin"?: string;
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["OpeningExplorerMasters"];
+        };
+      };
+      /** @description Invalid parameters, position or moves. */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          /** @example bad request: illegal move e2e5: illegal uci move */
+          "text/plain": string;
+        };
+      };
+    };
+  };
+  openingExplorerMasterGame: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        gameId: string;
+      };
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description The PGN representation of the game. */
+      200: {
+        headers: {
+          "Access-Control-Allow-Origin"?: string;
+          [name: string]: unknown;
+        };
+        content: {
+          "application/x-chess-pgn": string;
+        };
+      };
+      /** @description There is no game with this id. */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
           "text/plain": string;
         };
       };
@@ -14355,33 +14499,82 @@ export interface operations {
       };
     };
   };
-  openingExplorerMasterGame: {
+  openingExplorerBroadcasts: {
     parameters: {
-      query?: never;
-      header?: never;
-      path: {
-        gameId: string;
+      query?: {
+        /** @description Variant */
+        variant?: components["schemas"]["VariantKey"];
+        /**
+         * @description X-FEN or EPD of the root position
+         * @example rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2
+         */
+        fen?: string;
+        /**
+         * @description Comma separated sequence of legal moves in UCI notation.
+         *     Play additional moves starting from `fen`.
+         *     Required to find an opening name, if `fen` is not an exact match
+         *     for a named position.
+         * @example d2d4,d7d5,c2c4,c7c6,c4d5
+         */
+        play?: string;
+        /**
+         * @description FIDE id of a player, to include only their games (with `color`)
+         * @example 1503014
+         */
+        player?: number;
+        /** @description Color of `player` in the games to include (with `player`) */
+        color?: "white" | "black";
+        /** @description Comma separated list of game speeds to filter by */
+        speeds?: components["schemas"]["Speed"][];
+        /**
+         * @description Comma separated list of ratings groups to filter by.
+         *     Each group ranges from its value to the next higher
+         *     group in the enum (`0` from 0 to 999, `1000` from 1000 to 1199,
+         *     ..., `2500` from 2500 to any rating above).
+         */
+        ratings?: (0 | 1000 | 1200 | 1400 | 1600 | 1800 | 2000 | 2200 | 2500)[];
+        /**
+         * @description Include only games from this month or later: `YYYY-MM`, or `YYYY`
+         *     for January of that year
+         */
+        since?: string;
+        /**
+         * @description Include only games from this month or earlier: `YYYY-MM`, or `YYYY`
+         *     for December of that year
+         */
+        until?: string;
+        /** @description Number of most common moves to display */
+        moves?: number;
+        /** @description Maximum number of top games to display. */
+        topGames?: number;
+        /** @description Maximum number of recent games to display. */
+        recentGames?: number;
+        /** @description Optionally retrieve history */
+        history?: boolean;
       };
+      header?: never;
+      path?: never;
       cookie?: never;
     };
     requestBody?: never;
     responses: {
-      /** @description The PGN representation of the game. */
+      /** @description Opening statistics and game references for the position. */
       200: {
         headers: {
           "Access-Control-Allow-Origin"?: string;
           [name: string]: unknown;
         };
         content: {
-          "application/x-chess-pgn": string;
+          "application/json": components["schemas"]["OpeningExplorerBroadcasts"];
         };
       };
-      /** @description There is no game with this id. */
-      404: {
+      /** @description Invalid parameters, position or moves. */
+      400: {
         headers: {
           [name: string]: unknown;
         };
         content: {
+          /** @example bad request: illegal move e2e5: illegal uci move */
           "text/plain": string;
         };
       };
