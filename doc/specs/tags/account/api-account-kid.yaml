@@ -25,37 +25,3 @@ get:
           examples:
             default:
               $ref: "../../examples/account-getMyKidModeStatus.json.yaml"
-
-post:
-  operationId: accountKidPost
-  summary: Set my kid mode status
-  description: |
-    Set the kid mode status of the logged in user.
-    - <https://lichess.org/account/kid>
-  tags:
-    - Account
-  security:
-    - OAuth2: ["preference:write"]
-  parameters:
-    - in: query
-      name: v
-      required: true
-      description: Kid mode status
-      schema:
-        type: boolean
-      example: true
-  responses:
-    "200":
-      description: The kid mode status was set successfully for the logged in user.
-      headers:
-        Access-Control-Allow-Origin:
-          schema:
-            type: string
-            default: "'*'"
-      content:
-        application/json:
-          schema:
-            $ref: "../../schemas/Ok.yaml"
-          examples:
-            default:
-              $ref: "../../examples/account-setMyKidModeStatus.json.yaml"
