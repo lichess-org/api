@@ -26,6 +26,8 @@ properties:
     type: string
   winner:
     $ref: "./GameColor.yaml"
+  abortedBy:
+    $ref: "./GameColor.yaml"
   opening:
     $ref: "./GameOpening.yaml"
   moves:
