@@ -484,12 +484,7 @@ export interface paths {
      */
     get: operations["accountKid"];
     put?: never;
-    /**
-     * Set my kid mode status
-     * @description Set the kid mode status of the logged in user.
-     *     - <https://lichess.org/account/kid>
-     */
-    post: operations["accountKidPost"];
+    post?: never;
     delete?: never;
     options?: never;
     head?: never;
@@ -4928,9 +4923,6 @@ export interface components {
        */
       sayGG?: 0 | 1 | 2;
     };
-    Ok: {
-      ok: boolean;
-    };
     GamePgn: string;
     /** @enum {string} */
     Speed: "ultraBullet" | "bullet" | "blitz" | "rapid" | "classical" | "correspondence";
@@ -5090,6 +5082,9 @@ export interface components {
       winner?: components["schemas"]["GameColor"];
     };
     GameStream: components["schemas"]["GameStreamGame"][];
+    Ok: {
+      ok: boolean;
+    };
     /** @enum {string} */
     GameSource:
       | "lobby"
@@ -7680,33 +7675,6 @@ export interface operations {
           "application/json": {
             kid?: boolean;
           };
-        };
-      };
-    };
-  };
-  accountKidPost: {
-    parameters: {
-      query: {
-        /**
-         * @description Kid mode status
-         * @example true
-         */
-        v: boolean;
-      };
-      header?: never;
-      path?: never;
-      cookie?: never;
-    };
-    requestBody?: never;
-    responses: {
-      /** @description The kid mode status was set successfully for the logged in user. */
-      200: {
-        headers: {
-          "Access-Control-Allow-Origin"?: string;
-          [name: string]: unknown;
-        };
-        content: {
-          "application/json": components["schemas"]["Ok"];
         };
       };
     };
