@@ -5018,6 +5018,7 @@ export interface components {
       players: components["schemas"]["GamePlayers"];
       initialFen?: string;
       winner?: components["schemas"]["GameColor"];
+      abortedBy?: components["schemas"]["GameColor"];
       opening?: components["schemas"]["GameOpening"];
       moves?: string;
       pgn?: string;
