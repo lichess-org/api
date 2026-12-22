@@ -632,6 +632,9 @@ paths:
   /api/streamer/live:
     $ref: "./tags/users/api-streamer-live.yaml"
 
+  /api/streamer/channels:
+    $ref: "./tags/users/api-streamer-channels.yaml"
+
   /api/crosstable/{user1}/{user2}:
     $ref: "./tags/users/api-crosstable-user1-user2.yaml"
 

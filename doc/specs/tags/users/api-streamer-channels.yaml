@@ -1,0 +1,44 @@
+get:
+  operationId: streamerChannels
+  summary: Get approved streamer channels
+  description: |
+    **This endpoint can only be used by Lichess administrators. It will not work if you do not have the appropriate permissions.** To see who is currently streaming, use [Get live streamers](#tag/users/GET/api/streamer/live) instead.
+    Get the Twitch and YouTube channels of all approved streamers, whether or not they are currently live.
+    Streamers are streamed as [ndjson](#description/streaming-with-nd-json).
+  tags:
+    - Users
+  security:
+    - OAuth2: []
+  responses:
+    "200":
+      description: The list of approved streamers and their channels.
+      headers:
+        Access-Control-Allow-Origin:
+          schema:
+            type: string
+            default: "'*'"
+      content:
+        application/x-ndjson:
+          schema:
+            type: object
+            properties:
+              _id:
+                type: string
+                description: The user ID of the streamer
+              tier:
+                type: integer
+                minimum: 0
+                maximum: 10
+                description: The homepage featuring tier of the streamer
+              twitch:
+                type: string
+                description: The Twitch user ID. Absent if the streamer has no Twitch channel.
+              youtube:
+                type: string
+                description: The YouTube channel ID. Absent if the streamer has no YouTube channel.
+            required:
+              - _id
+              - tier
+          examples:
+            default:
+              $ref: "../../examples/users-getStreamerChannels.json.yaml"
