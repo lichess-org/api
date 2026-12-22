@@ -1,4 +1,4 @@
-import { example, localClient, prodClient } from "./config";
+import { example, firstNdJson, localClient, prodClient, streamTimeout } from "./config";
 
 export default async function users() {
   await example(
@@ -93,6 +93,20 @@ export default async function users() {
   );
 
   await example("users", "getLiveStreamers", prodClient().GET("/api/streamer/live"));
+
+  await example(
+    "users",
+    "getStreamerChannels",
+    firstNdJson(
+      await localClient("superadmin").GET("/api/streamer/channels", {
+        headers: {
+          Accept: "application/x-ndjson",
+        },
+        parseAs: "stream",
+        signal: streamTimeout(),
+      }),
+    ),
+  );
 
   await example(
     "users",
