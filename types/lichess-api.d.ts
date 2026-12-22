@@ -2549,6 +2549,28 @@ export interface paths {
     patch?: never;
     trace?: never;
   };
+  "/api/streamer/channels": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    /**
+     * Get approved streamer channels
+     * @description **This endpoint can only be used by Lichess administrators. It will not work if you do not have the appropriate permissions.** To see who is currently streaming, use [Get live streamers](#tag/users/GET/api/streamer/live) instead.
+     *     Get the Twitch and YouTube channels of all approved streamers, whether or not they are currently live.
+     *     Streamers are streamed as [ndjson](#description/streaming-with-nd-json).
+     */
+    get: operations["streamerChannels"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
   "/api/crosstable/{user1}/{user2}": {
     parameters: {
       query?: never;
@@ -11826,6 +11848,36 @@ export interface operations {
               image?: string;
             };
           })[];
+        };
+      };
+    };
+  };
+  streamerChannels: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description The list of approved streamers and their channels. */
+      200: {
+        headers: {
+          "Access-Control-Allow-Origin"?: string;
+          [name: string]: unknown;
+        };
+        content: {
+          "application/x-ndjson": {
+            /** @description The user ID of the streamer */
+            _id: string;
+            /** @description The homepage featuring tier of the streamer */
+            tier: number;
+            /** @description The Twitch user ID. Absent if the streamer has no Twitch channel. */
+            twitch?: string;
+            /** @description The YouTube channel ID. Absent if the streamer has no YouTube channel. */
+            youtube?: string;
+          };
         };
       };
     };
