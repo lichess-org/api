@@ -4,7 +4,7 @@ get:
   description: |
     Get a random Lichess puzzle in JSON format.
 
-    If authenticated, only returns puzzles that the user has never seen before.
+    If authenticated, only returns puzzles that the user has never solved before.
 
     **DO NOT** use this endpoint to enumerate puzzles for mass download. Instead, download the [full public puzzle database](https://database.lichess.org/#puzzles).
   tags:
