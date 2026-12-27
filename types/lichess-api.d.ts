@@ -208,7 +208,7 @@ export interface paths {
      * Get a new puzzle
      * @description Get a random Lichess puzzle in JSON format.
      *
-     *     If authenticated, only returns puzzles that the user has never seen before.
+     *     If authenticated, only returns puzzles that the user has never solved before.
      *
      *     **DO NOT** use this endpoint to enumerate puzzles for mass download. Instead, download the [full public puzzle database](https://database.lichess.org/#puzzles).
      */
@@ -232,7 +232,7 @@ export interface paths {
      * Get multiple puzzles at once
      * @description Get a batch of random Lichess puzzles in JSON format.
      *
-     *     If authenticated, only returns puzzles that the user has never seen before.
+     *     If authenticated, only returns puzzles that the user has never solved before.
      *
      *     **DO NOT** use this endpoint to enumerate puzzles for mass download. Instead, download the [full public puzzle database](https://database.lichess.org/#puzzles).
      */
