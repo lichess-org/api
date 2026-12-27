@@ -1,18 +1,14 @@
 get:
   operationId: openingExplorerBroadcasts
-  summary: Broadcast games (experimental)
+  summary: Broadcast games
   description: |
     **Endpoint: <https://explorer.lichess.org/broadcasts>**
-
-    > [!warning]
-    > Experimental: the database, parameters and responses may still change.
 
     Over-the-board games relayed by [Lichess broadcasts](https://lichess.org/broadcast).
 
     Speeds come from the free-form time controls of the broadcasts, where
     they can be determined (games without a known speed are only included
-    when not filtering by speed). Ratings are those of the broadcasts,
-    mostly FIDE ratings.
+    when not filtering by speed). Ratings are mostly FIDE ratings.
 
     With `player` and `color`, only the games of the player with that FIDE
     id and color are included. Moves then have the average rating of the
